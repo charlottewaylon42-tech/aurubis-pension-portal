@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Former Employee Assistance</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f3;
+  color: #20352d;
+}
+header {
+  background: #174638;
+  color: white;
+  padding: 25px 18px;
+  text-align: center;
+}
+header h1 { margin: 0; font-size: 25px; }
+header p { color: #d5e6dd; }
+main {
+  max-width: 520px;
+  margin: 25px auto;
+  padding: 18px;
+}
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #0001;
+}
+h2 { color: #174638; }
+label {
+  display: block;
+  margin-top: 16px;
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 7px;
+  border: 1px solid #ccd8d1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: #174638;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.notice {
+  background: #edf5f0;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+#message {
+  margin-top: 15px;
+  color: #174638;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 12px;
+  color: #68776f;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Former Employee Assistance</h1>
+  <p>Pension enquiry information portal</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>
+      This independent development prototype is intended
+      to help former workers request information about
+      possible outstanding pension benefits.
+    </p>
+
+    <div class="notice">
+      This is not an official Aurubis AG pension portal.
+      No pension eligibility or payment is guaranteed.
+      Pension claims must be verified with the authorized
+      pension plan administrator.
+    </div>
+
+    <h2>Request an enquiry</h2>
+
+    <form id="enquiryForm">
+
+      <label>Full name</label>
+      <input type="text" required maxlength="100"
+      placeholder="Enter your name">
+
+      <label>Email address</label>
+      <input type="email" required
+      placeholder="Enter your email">
+
+      <label>Former workplace</label>
+      <input type="text" required
+      placeholder="Company or former workplace">
+
+      <label>Approximate employment period</label>
+      <input type="text"
+      placeholder="Example: 2005–2018">
+
+      <label>Type of enquiry</label>
+      <select required>
+        <option value="">Select an enquiry</option>
+        <option>Outstanding pension enquiry</option>
+        <option>Pension eligibility information</option>
+        <option>Application status enquiry</option>
+        <option>Other</option>
+      </select>
+
+      <label>Additional message</label>
+      <textarea rows="4" maxlength="1000"
+      placeholder="Describe your enquiry"></textarea>
+
+      <div class="notice">
+        Do not enter Social Security numbers, bank
+        information, passwords or identity documents.
+        This demonstration form does not transmit or
+        store your information.
+      </div>
+
+      <button type="submit">Submit demo enquiry</button>
+      <div id="message"></div>
+    </form>
+  </div>
+</main>
+
+<footer>
+  Independent development prototype<br>
+  Pension enquiries must be verified with the
+  relevant authorized pension administrator.
+</footer>
+
+<script>
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+  document.getElementById("message").textContent =
+    "Demo successful. No information was transmitted.";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
