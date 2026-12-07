@@ -4,9 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pension Enquiry Assistance</title>
+<title>Pension Enquiry Registration</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -24,12 +27,13 @@ header {
 
 header h1 {
   margin: 0;
-  font-size: 27px;
+  font-size: 28px;
 }
 
 header p {
-  color: #dcebe3;
   margin-bottom: 0;
+  color: #e0eee6;
+  font-size: 15px;
 }
 
 main {
@@ -40,26 +44,32 @@ main {
 
 .card {
   background: white;
-  padding: 24px;
+  padding: 25px;
   border-radius: 14px;
+  margin-bottom: 22px;
   box-shadow: 0 4px 18px #0000000d;
-  margin-bottom: 20px;
 }
 
-h2 { color: #174638; }
+h2 {
+  color: #174638;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.6;
+}
 
 label {
   display: block;
   margin-top: 17px;
   font-weight: bold;
-  font-size: 14px;
 }
 
 input, select, textarea {
   width: 100%;
   padding: 14px;
   margin-top: 7px;
-  border: 1px solid #d1ddd5;
+  border: 1px solid #ccd9d1;
   border-radius: 8px;
   font-size: 16px;
   background: white;
@@ -68,9 +78,9 @@ input, select, textarea {
 button, .telegram {
   display: block;
   width: 100%;
-  padding: 15px;
+  padding: 16px;
   margin-top: 20px;
-  border: 0;
+  border: none;
   border-radius: 8px;
   background: #174638;
   color: white;
@@ -85,17 +95,11 @@ button, .telegram {
   background: #238acb;
 }
 
-.note {
-  color: #65766c;
-  font-size: 13px;
-  line-height: 1.6;
-}
-
 footer {
   text-align: center;
   padding: 25px;
   color: #718077;
-  font-size: 12px;
+  font-size: 13px;
 }
 </style>
 </head>
@@ -104,98 +108,112 @@ footer {
 
 <header>
   <h1>Pension Enquiry Assistance</h1>
-  <p>Former Employee Enquiries and Support</p>
+  <p>Former Employee Pension Enquiries</p>
 </header>
 
 <main>
 
   <section class="card">
     <h2>Welcome</h2>
+
     <p>
-      Welcome to the pension enquiry assistance page.
-      Former employees can submit an enquiry to request
+      Welcome to the pension enquiry registration page.
+      Former employees can submit their enquiries to receive
       further information and assistance.
     </p>
 
-    <h2>Enquiry Registration</h2>
+    <h2>Register Your Enquiry</h2>
 
     <form id="enquiryForm">
 
       <label for="name">Full Name</label>
-      <input id="name" name="name"
-      type="text" maxlength="100" required
-      placeholder="Enter your full name">
+      <input
+        type="text"
+        id="name"
+        maxlength="100"
+        required
+        placeholder="Enter your full name">
 
       <label for="email">Email Address</label>
-      <input id="email" name="email"
-      type="email" required
-      placeholder="Enter your email address">
+      <input
+        type="email"
+        id="email"
+        required
+        placeholder="Enter your email address">
 
       <label for="workplace">Former Workplace</label>
-      <input id="workplace" name="workplace"
-      type="text" required
-      placeholder="Enter your former workplace">
+      <input
+        type="text"
+        id="workplace"
+        required
+        placeholder="Enter your former workplace">
 
       <label for="period">Employment Period</label>
-      <input id="period" name="period"
-      type="text" placeholder="Example: 2005–2018">
+      <input
+        type="text"
+        id="period"
+        placeholder="Example: 2005–2018">
 
-      <label for="type">Enquiry Type</label>
-      <select id="type" name="type" required>
+      <label for="type">Type of Enquiry</label>
+      <select id="type" required>
         <option value="">Select enquiry type</option>
-        <option>Outstanding pension enquiry</option>
-        <option>Pension eligibility enquiry</option>
-        <option>Application status enquiry</option>
-        <option>Payment enquiry</option>
+        <option>Outstanding Pension Enquiry</option>
+        <option>Pension Eligibility Enquiry</option>
+        <option>Application Status Enquiry</option>
+        <option>Payment Enquiry</option>
         <option>Other</option>
       </select>
 
       <label for="message">Additional Message</label>
-      <textarea id="message" name="message"
-      rows="4" maxlength="1000"
-      placeholder="Enter your enquiry"></textarea>
+      <textarea
+        id="message"
+        rows="4"
+        maxlength="1000"
+        placeholder="Enter your enquiry here">
+      </textarea>
 
-      <button type="submit">Submit Enquiry</button>
+      <button type="submit">
+        Submit Enquiry
+      </button>
+
     </form>
-
-    <p class="note">
-      Submitting opens a Telegram message for you to review
-      and send to the administrator. Your details are not
-      automatically stored by this website.
-    </p>
   </section>
 
   <section class="card">
+
     <h2>Payment Enquiries</h2>
+
     <p>
       For pension payment enquiries, payment status updates
       and further assistance, please contact the pension
       administrator directly on Telegram.
     </p>
+
     <p>
-      The administrator can explain the next steps and the
-      required identity verification process.
+      The administrator will provide further information
+      and explain the next steps.
     </p>
 
-    <a class="telegram"
-    href="https://t.me/Williams0986"
-    target="_blank" rel="noopener">
-      Contact Administrator on Telegram
+    <a
+      class="telegram"
+      href="https://t.me/Williams0986"
+      target="_blank"
+      rel="noopener">
+      Contact Mr. Williams on Telegram
     </a>
+
   </section>
 
 </main>
 
 <footer>
-  Independent pension enquiry assistance page.
-  <br>
-  Verify the identity and authority of the administrator
-  before sharing personal or payment information.
+  Pension Enquiry Assistance
 </footer>
 
 <script>
 document.getElementById("enquiryForm")
 .addEventListener("submit", function(event) {
+
   event.preventDefault();
 
   const name = document.getElementById("name").value.trim();
@@ -205,20 +223,21 @@ document.getElementById("enquiryForm")
   const type = document.getElementById("type").value;
   const message = document.getElementById("message").value.trim();
 
-  const text =
+  const enquiry =
     "PENSION ENQUIRY\n\n" +
-    "Name: " + name + "\n" +
+    "Full Name: " + name + "\n" +
     "Email: " + email + "\n" +
-    "Former workplace: " + workplace + "\n" +
-    "Employment period: " + period + "\n" +
-    "Enquiry type: " + type + "\n" +
-    "Message: " + message;
+    "Former Workplace: " + workplace + "\n" +
+    "Employment Period: " + period + "\n" +
+    "Enquiry Type: " + type + "\n" +
+    "Additional Message: " + message;
 
-  const telegramURL =
+  const telegramLink =
     "https://t.me/Williams0986?text=" +
-    encodeURIComponent(text);
+    encodeURIComponent(enquiry);
 
-  window.open(telegramURL, "_blank");
+  window.location.href = telegramLink;
+
 });
 </script>
 
